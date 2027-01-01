@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Flag of Texas">
+  <!-- Official proportions 2:3. Colors: Old Glory Blue #002868, Old Glory Red #BF0A30 -->
+  <rect width="1080" height="720" fill="#ffffff"/>
+  <rect y="360" width="1080" height="360" fill="#BF0A30"/>
+  <rect width="360" height="720" fill="#002868"/>
+  <polygon fill="#ffffff" points="180.0,225.0 210.3,318.3 308.4,318.3 229.0,375.9 259.4,469.2 180.0,411.6 100.6,469.2 131.0,375.9 51.6,318.3 149.7,318.3"/>
+</svg>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Nate Hill</title>
+  <meta name="description" content="Nate Hill's resume.">
+  <meta property="og:title" content="Resume | Nate Hill">
+  <meta property="og:description" content="Nate Hill's resume.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/placeholder-portrait.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== HEADER (keep in sync across all pages) ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Nate Hill<span>Software Engineer</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="positions.html">Positions</a></li>
+          <li class="nav-cta"><a href="resume.html">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- ===== /HEADER ===== -->
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Resume</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container resume-layout">
+        <div class="resume-main">
+          <section class="resume-section">
+            <h2>Education</h2>
+            <article class="resume-entry">
+              <h3>Stanford University</h3>
+              <p class="resume-meta"><span>Coursework toward Master of Science in Computer Science</span><span class="resume-dates">September 2023 – March 2026</span></p>
+            </article>
+            <article class="resume-entry">
+              <h3>The University of Texas at Austin</h3>
+              <p class="resume-meta"><span>Bachelor of Science in Computer Science Honors</span><span class="resume-dates">May 2022</span></p>
+              <p>GPA: 4.00 – With Highest Honors</p>
+            </article>
+          </section>
+          <section class="resume-section">
+            <h2>Work Experience</h2>
+            <article class="resume-entry">
+              <h3>Avride <span>Austin, TX</span></h3>
+              <p class="resume-meta"><span>Pipeline Software Engineer</span><span class="resume-dates">November 2025 – Present</span></p>
+              <ul>
+                <li>Created an eBPF service for tracking page faults and scheduler behavior on cars and robots, allowing performance engineers to deep-dive into memory and scheduling issues</li>
+                <li>Resolved a severe performance regression in production for robots by introducing a new optimization to the sending of status messages. Success messages were previously published thousands of times per second. After, they were published at a rate of 1Hz. This enabled robots in production to resume normal motion on main. (Hotfix was to use old release)</li>
+                <li>Service to generate Perfetto traces from graphical debug UI. Engineers have the ability to create a Perfetto trace at a given time in a ride where a performance regression occurred, helping them deep-dive into performance issues.</li>
+                <li>Several refactoring tasks that eliminated technical debt, removed dead code, and improved overall pipeline architecture.</li>
+              </ul>
+            </article>
+            <article class="resume-entry">
+              <h3>Cadence <span>Austin, TX</span></h3>
+              <p class="resume-meta"><span>Software Engineer II, Computer Graphics</span><span class="resume-dates">July 2024 – September 2025</span></p>
+              <ul>
+                <li>Developed numerous graphics related features for the Fidelity Pointwise CFD (computational fluid dynamics) product.
+                  <ul>
+                    <li>Updated rendering of the Pointwise Hyperbolic Extrusion Solver to better display extruded blocks and errors that occur while users are extruding. The previous display only showed a yellow wireframe with only an error message popup when a stop condition (total height, skewness, aspect ratio, and Jacobian) was reached. The new display lets the user toggle between wireframe, flat shaded, phong shaded, and hidden line rendering modes. Error cells are also displayed in red. A table also allows the user to toggle on/off display of the 4 error categories.</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+            <article class="resume-entry">
+              <h3>Snapchat <span>Santa Monica, CA</span></h3>
+              <p class="resume-meta"><span>C++ Engineer, Computer Graphics</span><span class="resume-dates">August 2022 – February 2024</span></p>
+              <ul>
+                <li>Created a code generator using libclang to generate C++ code for classes with annotations in the Snapchat Lens Engine. This follows a similar design paradigm to Unreal Engine’s C++ blueprint annotations.</li>
+                <li>Made the Snapchat Physics Engine more cross-platform deterministic by changing the pseudorandom number generation algorithm</li>
+                <li>Helped migrate the Snapchat Lens Engine to use Metal for iOS</li>
+                <li>Created an OpenGL graphics pipeline cache to improve shader loading time</li>
+                <li>Operational C++ experience through on call</li>
+              </ul>
+            </article>
+            <article class="resume-entry">
+              <h3>Amazon <span>Seattle, WA</span></h3>
+              <p class="resume-meta"><span>Software Engineer Intern</span><span class="resume-dates">Fall 2021</span></p>
+              <ul>
+                <li>Responsible for creating an NLP model to analyze sentiment and topics of seller reviews related to the subreddit r/FulfillmentByAmazon.</li>
+                <li>Priyank Porwal (<strong>The Director of Fulfillment By Amazon</strong>) was <strong>very impressed</strong> with the results of my model.</li>
+              </ul>
+            </article>
+            <article class="resume-entry">
+              <h3>NASA <span>Houston, TX</span></h3>
+              <p class="resume-meta"><span>Software Engineer Intern</span><span class="resume-dates">Summer 2021</span></p>
+              <ul>
+                <li>Developed TSPH (Trick Smoothed Particle Hydrodynamics), a fluid simulation within the NASA open source Trick simulation framework
+                  <ul>
+                    <li>Used Nvidia <strong>CUDA</strong> GPU hardware acceleration to improve performance of simulation</li>
+                    <li>Used Marching Cubes algorithm to render a closed form mesh of the fluid rather than discrete particles</li>
+                    <li>Developed an <strong>OpenGL</strong> graphics frontend for the simulation</li>
+                    <li>Potential future applications in the NASA Artemis Program for simulating fluid in tank of rocket, air interactions with spacecraft, and splashdowns of spacecraft in ocean</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+            <article class="resume-entry">
+              <h3>Amazon <span>Seattle, WA</span></h3>
+              <p class="resume-meta"><span>Software Engineer Intern</span><span class="resume-dates">Summer 2020</span></p>
+              <ul>
+                <li>Developed an Anomaly Detection System for Reimbursement Policies in <strong>Python (PySpark)</strong> and <strong>Typescript (AWS CDK)</strong>
+                  <ul>
+                    <li>Expected to save on the order of $10 million per year by alerting on anomalous policy behavior</li>
+                  </ul>
+                </li>
+              </ul>
+            </article>
+            <article class="resume-entry">
+              <h3>Nokia <span>Irving, TX</span></h3>
+              <p class="resume-meta"><span>Software Engineer Intern</span><span class="resume-dates">Summer 2019</span></p>
+            </article>
+          </section>
+          <section class="resume-section">
+            <h2>Projects</h2>
+            <article class="resume-entry">
+              <h3>Pintos Operating System in C</h3>
+              <ul>
+                <li>Created a threading system, user program support, a VM system, and a file system.</li>
+              </ul>
+            </article>
+            <article class="resume-entry">
+              <h3>Gerstner Wave Simulation in C++ and OpenGL</h3>
+              <ul>
+                <li>Used the OpenGL tessellation control shader (TCS) and tessellation evaluation shader (TES) to create a simulation of ocean waves using the Gerstner model.</li>
+              </ul>
+            </article>
+            <article class="resume-entry">
+              <h3>Procedurally Generated Planetary Systems in C++ and OpenGL</h3>
+              <ul>
+                <li>The system simulated the physics of a solar system with planetary orbits, planetary rotations, and a comet that obeyed Newton’s Law of Gravitation.</li>
+              </ul>
+            </article>
+            <article class="resume-entry">
+              <h3>Rigid Body Cloth Simulation in C++ and OpenGL</h3>
+              <ul>
+                <li>Simulated the interaction of cloth and a model Bevo using position based dynamics (PBD) and continuous time collision detection (CTCD)</li>
+              </ul>
+            </article>
+          </section>
+        </div>
+
+        <aside class="card resume-awards" aria-labelledby="awards-heading">
+          <h2 id="awards-heading">Awards</h2>
+          <ul>
+            <li><strong>Phi Beta Kappa Junior Year Election</strong> Elected for being in the top 3% of the College of Natural Sciences</li>
+            <li><strong>2020 &amp; 2021 UT Distinguished College Scholar</strong> Top 4% GPA in College of Natural Sciences</li>
+            <li><strong>University Honors (6x)</strong></li>
+            <li><strong>College of Natural Sciences Second Year Excellence Award</strong></li>
+            <li><strong>Six Star Gold Problem Solving Badge on Hackerrank</strong> Top 1% in the world in algorithms score</li>
+            <li><strong>2018 UIL Academic Individual State Champion in Physics</strong> Placed 1st out of 26 state finalists at state championship</li>
+            <li><strong>2018 UIL Academic Individual State Runner-Up in Computer Science</strong> Placed 2nd out of 23 state finalists at state championship</li>
+            <li><strong>3rd Place Team in Computer Science at 2018 UIL Academic State Championship</strong> Team captain. Highest programming score of five state finalist teams.</li>
+            <li><strong>2018 Ponder High School Salutatorian</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (keep in sync across all pages) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">Nate Hill<span>Software Engineer</span></a>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="positions.html">Positions</a></li>
+            <li><a href="resume.html">Resume</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/robert-n-hill/">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2027 Nate Hill</p>
+      </div>
+    </div>
+  </footer>
+  <!-- ===== /FOOTER ===== -->
+
+  <script src="js/main.js"></script>
+</body>
+</html>

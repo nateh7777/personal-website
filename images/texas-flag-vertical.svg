@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1080" role="img" aria-label="Flag of Texas, displayed vertically">
+  <!-- Vertical display per the Texas Flag Code: blue stripe uppermost, white stripe to the viewer's left -->
+  <rect width="720" height="1080" fill="#BF0A30"/>
+  <rect y="360" width="360" height="720" fill="#ffffff"/>
+  <rect width="720" height="360" fill="#002868"/>
+  <polygon fill="#ffffff" points="360.0,45.0 390.3,138.3 488.4,138.3 409.0,195.9 439.4,289.2 360.0,231.6 280.6,289.2 311.0,195.9 231.6,138.3 329.7,138.3"/>
+</svg>
